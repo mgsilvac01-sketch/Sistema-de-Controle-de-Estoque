@@ -117,13 +117,13 @@ cd Sistema-de-Controle-de-Estoque
 Windows:
 
 ```bash
-gcc Codigo.c -o sistema_estoque.exe
+gcc Codigo.c -o sistema_estoque.exe.\sistema_estoque.exe
 ```
 
 Linux:
 
 ```bash
-gcc Codigo.c -o sistema_estoque
+gcc Codigo.c -o sistema_estoque./sistema_estoque
 ```
 
 **4. Execute o programa:**
