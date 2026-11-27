@@ -2,7 +2,9 @@
 
 ## Apresentação do sistema
 
-Projeto desenvolvido em linguagem C com o objetivo de simular um sistema de gerenciamento de estoque de um mercado. A aplicação permite cadastrar e gerenciar produtos, controlar vendas, realizar reposições de mercadorias e gerar relatórios administrativos.
+Projeto desenvolvido em linguagem C com o objetivo de simular um sistema de gerenciamento de estoque de um mercado.
+
+A aplicação permite cadastrar e gerenciar produtos, controlar vendas, realizar reposições de mercadorias e gerar relatórios administrativos.
 
 O sistema funciona por meio de um menu interativo no terminal, disponibilizando diferentes operações para facilitar o gerenciamento dos produtos e acompanhar o desempenho das vendas.
 
@@ -27,6 +29,7 @@ As informações de estoque e vendas são atualizadas conforme as operações re
 ## Funcionalidades disponíveis
 
 ### 1. Cadastro de produtos
+
 Permite registrar novos produtos informando:
 - Código de identificação;
 - Nome do produto;
@@ -36,6 +39,7 @@ Permite registrar novos produtos informando:
 Possui validações para impedir códigos menores ou iguais a zero, códigos duplicados, preços não positivos e quantidades negativas.
 
 ### 2. Listagem de produtos
+
 Apresenta todos os produtos cadastrados e suas respectivas informações:
 - Nome;
 - Código;
@@ -45,9 +49,11 @@ Apresenta todos os produtos cadastrados e suas respectivas informações:
 - Faturamento individual.
 
 ### 3. Consulta de produtos
+
 Permite localizar um produto específico por meio de seu código e visualizar suas informações detalhadas, incluindo estoque disponível, quantidade vendida, preço e faturamento.
 
 ### 4. Registro de vendas
+
 Possibilita registrar a venda de produtos cadastrados, realizando automaticamente:
 - Atualização da quantidade disponível em estoque;
 - Atualização do total de unidades vendidas;
@@ -56,9 +62,11 @@ Possibilita registrar a venda de produtos cadastrados, realizando automaticament
 O sistema também verifica se existe estoque suficiente para realizar a venda.
 
 ### 5. Reposição de estoque
+
 Permite adicionar novas unidades aos produtos cadastrados, atualizando automaticamente a quantidade disponível em estoque.
 
 ### 6. Relatório geral
+
 Apresenta informações consolidadas sobre o estoque e o desempenho das vendas, incluindo:
 
 **Resumo do estoque:**
@@ -69,8 +77,8 @@ Apresenta informações consolidadas sobre o estoque e o desempenho das vendas, 
 
 **Desempenho das vendas:**
 - Faturamento total;
-- Quantidade de unidades vendidas do produto com maior número de vendas;
-- Produto com maior quantidade de vendas.
+- Produto com maior quantidade de vendas;
+- Quantidade de unidades vendidas pelo produto mais vendido.
 
 **Situação do estoque:**
 - Produto com maior quantidade disponível;
@@ -78,6 +86,7 @@ Apresenta informações consolidadas sobre o estoque e o desempenho das vendas, 
 - Quantidade de produtos sem estoque.
 
 ### 7. Encerramento
+
 Permite finalizar a execução do sistema por meio da opção correspondente no menu principal.
 
 ## Tecnologias utilizadas
@@ -85,6 +94,7 @@ Permite finalizar a execução do sistema por meio da opção correspondente no 
 - **Linguagem C:** utilizada para desenvolver toda a lógica e estrutura do sistema.
 - **stdio.h:** biblioteca utilizada para operações de entrada e saída de dados.
 - **ctype.h:** biblioteca utilizada para manipulação e conversão de caracteres.
+- **GCC:** compilador utilizado para gerar o executável do programa.
 
 ## Como compilar e executar
 
@@ -99,13 +109,21 @@ git clone URL_DO_REPOSITORIO
 **2. Acesse a pasta do projeto:**
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd Sistema-de-Controle-de-Estoque
 ```
 
-**3. Compile o código utilizando GCC:**
+**3. Compile o código:**
+
+Windows:
 
 ```bash
-gcc sistema_estoque.c -o sistema_estoque
+gcc Codigo.c -o sistema_estoque.exe
+```
+
+Linux:
+
+```bash
+gcc Codigo.c -o sistema_estoque
 ```
 
 **4. Execute o programa:**
@@ -121,8 +139,6 @@ Linux:
 ```bash
 ./sistema_estoque
 ```
-
-*Observação: substitua `sistema_estoque.c` pelo nome real do arquivo-fonte, caso seja diferente.*
 
 ## Conceitos de programação aplicados
 
